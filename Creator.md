@@ -1,5 +1,5 @@
 ## Creator
-The Creator module allows to create bitmaps. Glide is used to create the libraries and maintain them.
+The Creator module allows to create bitmaps. Glide is used to create the bitmaps and maintain them.
 
 **`createBitmap(context: Context, width:Int, height:Int, @ColorInt color:Int): BitBeautyBitmap?`**  
 This will create a bitmap of ARGB_8888 format with the specified color.
