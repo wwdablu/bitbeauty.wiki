@@ -3,3 +3,4 @@ An android library that allows the developers to perform certain bitmap operatio
 
 Contents
 * [Creator](https://github.com/wwdablu/bitbeauty/wiki/Creator)
+* [Editor](https://github.com/wwdablu/bitbeauty/wiki/Editor)
