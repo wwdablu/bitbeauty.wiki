@@ -14,5 +14,3 @@ Erase the content of the bitmap with the color specified.
 
 **`rotate(context: Context, bitBeautyBitmap: BitBeautyBitmap, degree:Float): BitBeautyBitmap?`**  
 Rotates the bitmap in the degree provided. Note, this would create a new bitmap which would be larger in size compared to the original bitmap. _Example, a 300 x 300 source image on rotate would create a 424 x 424 bitmap._  
-
-[Back](https://github.com/wwdablu/bitbeauty/wiki)  
