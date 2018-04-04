@@ -15,3 +15,5 @@ Create a bitmap from the provided URL. It will download the image and then gener
 
 **`createBitmapFromBitmap(context: Context, bitmap: Bitmap): BitBeautyBitmap?`**  
 Create a bitmap enclosed in BitBeautyBitmap object from an existing bitmap. Note that the existing bitmap is not recycled by this method.
+
+[Back](https://github.com/wwdablu/bitbeauty/wiki)
