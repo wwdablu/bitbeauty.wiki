@@ -1,0 +1,2 @@
+## BitBeauty
+An android library that allows the developers to perform certain bitmap operations relatively easily and quickly using this library. It uses Glide, Bitmap and BitmapFactory internally to perform all the required operations along with the Android SDK.
