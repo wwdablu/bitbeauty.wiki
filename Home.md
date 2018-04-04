@@ -5,4 +5,5 @@ Contents
 * [Creator](https://github.com/wwdablu/bitbeauty/wiki/Creator)
 * [Editor](https://github.com/wwdablu/bitbeauty/wiki/Editor)
 * [Effects](https://github.com/wwdablu/bitbeauty/wiki/Effects)
+* [Shapes](https://github.com/wwdablu/bitbeauty/wiki/Shapes)
 * [Writer](https://github.com/wwdablu/bitbeauty/wiki/Writer)
